@@ -1,4 +1,4 @@
-# ¡Hola! Soy **Pablo Castrillón** 👋
+# ¡Hola! Soy **Pablo Castrillón**
 
 Soy graduado en **Ingeniería Informática - Ingeniería del Software** por la Universidad de Sevilla.
 
@@ -12,7 +12,7 @@ Actualmente busco una oportunidad profesional junior en Sevilla, con disponibili
 
 ---
 
-## 🚀 Proyectos destacados
+## Proyectos destacados
 
 ### Netiot — Plataforma IoT para gestión de nodos ESP32
 
@@ -51,7 +51,7 @@ Proyecto personal que permite comparar y simular el sonido de diferentes switche
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### IoT y sistemas
 
